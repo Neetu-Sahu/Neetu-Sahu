@@ -65,9 +65,9 @@ CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEE
 
 > ## 📄 A Comparative Artificial Intelligence Framework for Network Intrusion Detection Using Flow-Based Features
 >
-> **Journal:** Cureus Journal of Computer Science (Springer Nature)
-> • **Type:** Original Article
-> • **Published:** December 17, 2026  
+> **Journal:** Cureus Journal of Computer Science (Springer Nature)  
+> **Type:** Original Article  
+> **Published on:** December 17, 2026  
 > **Co-authors:** Rudra Pratap Singh, Dev Saxena, Rachit Kanchan, Dr. Pradeep Kumar Sharma  
 > [🔗 Read Paper (DOI: 10.7759/s44389-026-00438-8)](https://doi.org/10.7759/s44389-026-00438-8)
 
