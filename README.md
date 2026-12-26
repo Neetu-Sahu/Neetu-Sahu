@@ -1,152 +1,93 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=wave&height=240&color=gradient&text=Neetu%20Sahu&fontSize=54&fontColor=ffffff&animation=fadeIn&desc=Backend%20Developer%20%7C%20Data%20Analytics%20Enthusiast%20%7C%20IEEE%20Member&descAlignY=68&descSize=20" width="100%" />
-
-<br>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Backend+Developer;Data+Analytics+Enthusiast;IEEE+Member;Open+Source+Learner;Building+Technology+for+Real-World+Impact" />
-
-<br>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1&height=250&section=header&text=Neetu%20Sahu&fontSize=80&fontAlignY=35&desc=Backend%20Developer%20%7C%20Data%20Analytics%20Enthusiast%20%7C%20IEEE%20Member&descSize=22&descAlignY=65&animation=fadeIn" alt="Neetu Sahu Banner" />
+</div>
 
 <p align="center">
-  🎓 B.Tech Computer Science & Engineering (2024–2028)<br>
-  🏫 Shri Ram Murti Smarak College of Engineering & Technology<br>
-  💻 Passionate about Backend Development, APIs, Databases & Software Engineering<br>
-  📊 Exploring Data Analytics, Machine Learning & Prompt Engineering<br>
-  🚀 Building impactful solutions while solving real-world challenges through technology
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Backend+Developer;Data+Analytics+Enthusiast;IEEE+Member;Open+Source+Learner;Building+Technology+for+Real-World+Impact" alt="Typing Animation" />
 </p>
 
-<img src="https://img.shields.io/badge/BACKEND-DEVELOPER-4CAF50?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DATA-ANALYTICS-E91E63?style=for-the-badge" />
-<img src="https://img.shields.io/badge/IEEE-MEMBER-1E88E5?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PYTHON-DEVELOPER-00BCD4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OPEN_SOURCE-LEARNER-F44336?style=for-the-badge" />
+<h3 align="center">
+CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEEE Member
+</h3>
 
-</div>
+<p align="center">
+🎓 B.Tech Computer Science & Engineering (2024–2028)<br>
+🏫 Shri Ram Murti Smarak College of Engineering & Technology<br>
+💻 Passionate about Backend Development, APIs, Databases & Software Engineering<br>
+📊 Exploring Data Analytics, Machine Learning & Prompt Engineering<br>
+🚀 Building impactful solutions while solving real-world challenges through technology
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/CSE-Undergrad-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BACKEND-DEVELOPER-4CAF50?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DATA-ANALYTICS-E91E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/IEEE-MEMBER-00629B?style=for-the-badge&logo=ieee&logoColor=white"/>
+<img src="https://img.shields.io/badge/OPEN_SOURCE-LEARNER-F44336?style=for-the-badge&logo=github"/>
+</p>
 
 ---
 
 # 🚀 About Me
 
-- 🎓 Computer Science Engineering student with a strong foundation in software development and backend systems.
-- 💻 Focused on Backend Development using Python, FastAPI, Flask, Node.js, and modern web technologies.
-- 🗄️ Passionate about databases, API architecture, and scalable application design.
-- 📊 Exploring Data Analytics, Machine Learning, and intelligent data-driven solutions.
-- 🌱 Currently learning System Design, Cloud Technologies, and distributed systems.
-- 🤝 Active IEEE Member who enjoys learning, collaborating, and contributing to technology communities.
-- ⚡ Passionate about building impactful products that solve real-world problems.
+<p align="center">
+<a href="https://portfolio-alpha-ochre-ejeqekgnuj.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white"/>
+</a>
+
+<a href="https://mail.google.com/mail/u/0/?fs=1&tf=cm&source=mailto&to=neetusahu183@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/neetu-sahu-83877522b/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Neetu-Sahu">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+- 🎓 CSE'28 Student at SRMS CET, Bareilly
+- 💻 Focused on Backend Development using Python, FastAPI, Flask, Django, and Node.js
+- 🗄️ Passionate about databases, API architecture, and scalable application design
+- 📊 Exploring Data Analytics, Machine Learning, and intelligent data-driven solutions
+- 🌱 Currently learning System Design, Cloud Technologies, and distributed systems
+- 🤝 Active IEEE Member who enjoys collaborating and contributing to tech communities
+- ⚡ Building impactful products that solve real-world problems
 
 ---
 
-# 🛠️ Tech Stack
+# 🛠 Tech Stack
 
-## 💻 Programming Languages
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-
-## 🌐 Web Development
-
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-
-## ⚙️ Backend Development
-
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
-
-## 🗄️ Databases & Cloud
-
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
-## 📊 Data Analytics
-
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-
-## 🛠️ Development Tools & Design
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
+| Category | Technologies |
+| :--- | :--- |
+| **💻 Programming Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) |
+| **🌐 Web Development** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) |
+| **⚙ Backend Development** | ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB) ![Nodemon](https://img.shields.io/badge/Nodemon-323330?style=for-the-badge&logo=nodemon&logoColor=BBDEAD) |
+| **🗄 Databases & Cloud** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) |
+| **📊 Data Analytics** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-FFFFFF?style=for-the-badge&logo=Matplotlib&logoColor=black) |
+| **🛠 Tools & Design** | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Adobe](https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white) |
 
 ---
 
 # 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://yourinsights.vercel.app/api/insight?username=Neetu-Sahu&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" />
-</p>
+<div style="position: relative; width: 100%;">
+  <p align="center">
+    <a href="https://github.com/Neetu-Sahu">
+      <img src="https://yourinsights.vercel.app/api/insight?username=Neetu-Sahu&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" alt="Neetu's GitHub Insights" />
+    </a>
+  </p>
+</div>
 
 ---
 
 # 🚀 Featured Projects
 
-### 🏛️ BPIS
-Bharat Policy Intelligence System that analyzes socio-economic indicators and recommends suitable government schemes featuring:
-- AI-powered governance data analytics
-- Automated scheme filtering based on user demographics
-- Personalized eligibility mapping
-
-**Tech:** Python • AI • Analytics  
-[🔗 View Repository](https://github.com/Neetu-Sahu/BPIS-Bharat-Policy-Intelligence-System-)
-
----
-
-### 🌾 KhetSetu
-A sustainability-focused platform conceptualized for Smart India Hackathon that promotes:
-- Smart farming practices through crop disease detection.
-- Weather insights and agricultural awareness.
-- Educational content, gamification, and marketplace access.
-
-**Tech:** Flask • Python • AI  
-[🔗 View Repository](https://github.com/Neetu-Sahu/Khet-Setu)
-
----
-
-### 📰 Fake News Detector
-Machine learning-powered misinformation detection platform utilizing NLP and confidence analytics featuring:
-- Real-time article link and text classification
-- High-accuracy sentiment and stance breakdown
-- Detailed confidence rating metrics
-
-**Tech:** NLP • ML • Python  
-[🔗 View Repository](https://github.com/Neetu-Sahu/Fake-News-Detector)
-
----
-
-### 🤖 Aurix
-AI-integrated healthcare assistant robot designed for hospital automation, patient monitoring, and elderly-care assistance featuring:
-- Real-time vitals tracking and alerts.
-- Automation routines for medication scheduling.
-- Interactive user assistance module.
-
-**Tech:** AI • Robotics • Automation  
-[🔗 View Details](https://portfolio-alpha-ochre-ejeqekgnuj.vercel.app/#projects)
-
----
-
-### 📄 Resume Builder
-Professional resume generation platform featuring live preview and PDF export functionality featuring:
-- Dynamic template updating matching real-time user inputs
-- Clean, ATS-friendly markdown layouts
-- Fast local client-side rendering
-
-**Tech:** HTML • CSS • JavaScript  
-[🔗 View Details](https://portfolio-alpha-ochre-ejeqekgnuj.vercel.app/#projects)
+| 🏛️ BPIS | 🌾 KhetSetu | 📰 Fake News Detector | 🤖 Aurix | 📄 Resume Builder |
+| :---: | :---: | :---: | :---: | :---: |
+| Bharat Policy Intelligence System<br><br>![Python](https://img.shields.io/badge/-Python-222222?style=flat-square) ![AI](https://img.shields.io/badge/-AI-222222?style=flat-square)<br><br>Scheme analytics • Eligibility mapping<br><br>[![View](https://img.shields.io/badge/View-8A2BE2?style=flat-square&logo=github&logoColor=white)](https://github.com/Neetu-Sahu/BPIS-Bharat-Policy-Intelligence-System-) | SIH Sustainability & Agri Platform<br><br>![Flask](https://img.shields.io/badge/-Flask-222222?style=flat-square) ![Python](https://img.shields.io/badge/-Python-222222?style=flat-square) ![AI](https://img.shields.io/badge/-AI-222222?style=flat-square)<br><br>Crop detection • Gamified learning<br><br>[![View](https://img.shields.io/badge/View-8A2BE2?style=flat-square&logo=github&logoColor=white)](https://github.com/Neetu-Sahu/Khet-Setu) | ML Misinformation Detection<br><br>![NLP](https://img.shields.io/badge/-NLP-222222?style=flat-square) ![ML](https://img.shields.io/badge/-ML-222222?style=flat-square) ![Python](https://img.shields.io/badge/-Python-222222?style=flat-square)<br><br>Stance analysis • Confidence metrics<br><br>[![View](https://img.shields.io/badge/View-8A2BE2?style=flat-square&logo=github&logoColor=white)](https://github.com/Neetu-Sahu/Fake-News-Detector) | AI Healthcare Assistant Robot<br><br>![AI](https://img.shields.io/badge/-AI-222222?style=flat-square) ![Robotics](https://img.shields.io/badge/-Robotics-222222?style=flat-square)<br><br>Vitals tracking • Med routines<br><br>[![View](https://img.shields.io/badge/View-8A2BE2?style=flat-square&logo=github&logoColor=white)](https://portfolio-alpha-ochre-ejeqekgnuj.vercel.app/#projects) | Live Resume & PDF Generator<br><br>![HTML](https://img.shields.io/badge/-HTML-222222?style=flat-square) ![CSS](https://img.shields.io/badge/-CSS-222222?style=flat-square) ![JS](https://img.shields.io/badge/-JS-222222?style=for-the-badge&logo=javascript&logoColor=black)<br><br>ATS layouts • Client-side export<br><br>[![View](https://img.shields.io/badge/View-8A2BE2?style=flat-square&logo=github&logoColor=white)](https://portfolio-alpha-ochre-ejeqekgnuj.vercel.app/#projects) |
 
 ---
 
@@ -156,14 +97,7 @@ Professional resume generation platform featuring live preview and PDF export fu
 >
 > Advanced machine learning framework for detecting malicious network traffic patterns through intelligent packet analysis and behavioral classification.
 >
-> ### 🔍 Research Areas
-> * 🛡️ Malware Detection
-> * 🌐 Network Security
-> * 🤖 Machine Learning
-> * 🦈 Wireshark Analytics
-> * 🔒 Cybersecurity
->
-> ---
+> **Focus Areas:** Malware Detection • Network Security • Machine Learning • Wireshark Analytics • Cybersecurity  
 > 📄 Paper Status: **Coming Soon**
 
 ---
@@ -179,19 +113,25 @@ Professional resume generation platform featuring live preview and PDF export fu
 
 ---
 
-<div align="center">
+# 📚 Areas of Interest
 
-## 📫 Connect With Me
+- Backend Development
+- Data Analytics & Visualization
+- API Architecture
+- Database Engineering
+- Machine Learning & Prompt Engineering
+- System Design
+- Open Source
+- Cloud Computing
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-%23FF4500.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-alpha-ochre-ejeqekgnuj.vercel.app/)
-[![Email](https://img.shields.io/badge/EMAIL-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:neetusahu183@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neetu-sahu-83877522b/)
-[![GitHub](https://img.shields.io/badge/GITHUB-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Neetu-Sahu)
+---
 
 ## 💡 Motto
 
 > Building scalable technology, contributing to open source, and creating opportunities for others through innovation, leadership, and collaboration.
 
-⭐️ Always open to learning, collaborating, and building impactful technology.
+⭐ Always open to learning, collaborating, and building impactful technology.
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1&height=200&section=footer&text=Thanks%20for%20visiting!&fontSize=50&animation=fadeIn" alt="Footer Banner" />
 </div>
