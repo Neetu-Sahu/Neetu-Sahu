@@ -84,19 +84,6 @@ CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEE
 
 ---
 
-# 📚 Areas of Interest
-
-- Backend Development
-- Data Analytics & Visualization
-- API Architecture
-- Database Engineering
-- Machine Learning & Prompt Engineering
-- System Design
-- Open Source
-- Cloud Computing
-
----
-
 <div align="center">
 
 ## 📫 Connect With Me
