@@ -11,14 +11,6 @@ CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEE
 </h3>
 
 <p align="center">
-🎓 B.Tech Computer Science & Engineering (2024–2028)<br>
-🏫 Shri Ram Murti Smarak College of Engineering & Technology<br>
-💻 Passionate about Backend Development, APIs, Databases & Software Engineering<br>
-📊 Exploring Data Analytics, Machine Learning & Prompt Engineering<br>
-🚀 Building impactful solutions while solving real-world challenges through technology
-</p>
-
-<p align="center">
 <img src="https://img.shields.io/badge/CSE-Undergrad-blue?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/BACKEND-DEVELOPER-4CAF50?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DATA-ANALYTICS-E91E63?style=for-the-badge"/>
