@@ -11,6 +11,14 @@ CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEE
 </h3>
 
 <p align="center">
+🎓 B.Tech Computer Science & Engineering (2024–2028)<br>
+🏫 Shri Ram Murti Smarak College of Engineering & Technology<br>
+💻 Passionate about Backend Development, APIs, Databases & Software Engineering<br>
+📊 Exploring Data Analytics, Machine Learning & Prompt Engineering<br>
+🚀 Building impactful solutions while solving real-world challenges through technology
+</p>
+
+<p align="center">
 <img src="https://img.shields.io/badge/CSE-Undergrad-blue?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/BACKEND-DEVELOPER-4CAF50?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DATA-ANALYTICS-E91E63?style=for-the-badge"/>
@@ -85,12 +93,11 @@ CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEE
 
 # 📚 Research
 
-> ## 🧠 A Comparative AI Framework for Malware Detection Using Wireshark Derived Packet Analysis
+> ## 📄 A Comparative Artificial Intelligence Framework for Network Intrusion Detection Using Flow-Based Features
 >
-> Advanced machine learning framework for detecting malicious network traffic patterns through intelligent packet analysis and behavioral classification.
->
-> **Focus Areas:** Malware Detection • Network Security • Machine Learning • Wireshark Analytics • Cybersecurity  
-> 📄 Paper Status: **Coming Soon**
+> **Journal:** Cureus Journal of Computer Science (Springer Nature) • **Type:** Original Article • **Published:** December 17, 2026  
+> **Co-authors:** Rudra Pratap Singh, Dev Saxena, Neetu Sahu, Rachit Kanchan, Dr. Pradeep Kumar Sharma  
+> [🔗 Read Paper (DOI: 10.7759/s44389-026-00438-8)](https://doi.org/10.7759/s44389-026-00438-8)
 
 ---
 
@@ -118,12 +125,26 @@ CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEE
 
 ---
 
+<div align="center">
+
+## 📫 Connect With Me
+
+<a href="https://www.linkedin.com/in/neetu-sahu-83877522b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://mail.google.com/mail/u/0/?fs=1&tf=cm&source=mailto&to=neetusahu183@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://portfolio-alpha-ochre-ejeqekgnuj.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
+</a>
+
 ## 💡 Motto
 
 > Building scalable technology, contributing to open source, and creating opportunities for others through innovation, leadership, and collaboration.
 
 ⭐ Always open to learning, collaborating, and building impactful technology.
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1&height=200&section=footer&text=Thanks%20for%20visiting!&fontSize=50&animation=fadeIn" alt="Footer Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1&height=200&section=footer&text=Thanks%20for%20visiting!&fontSize=50&animation=fadeIn" alt="Footer Banner" />
+
 </div>
