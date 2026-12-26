@@ -1,14 +1,10 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1&height=250&section=header&text=Neetu%20Sahu&fontSize=80&fontAlignY=35&desc=Backend%20Developer%20%7C%20Data%20Analytics%20Enthusiast%20%7C%20IEEE%20Member&descSize=22&descAlignY=65&animation=fadeIn" alt="Neetu Sahu Banner" />
-</div>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Backend+Developer;Data+Analytics+Enthusiast;IEEE+Member;Open+Source+Learner;Building+Technology+for+Real-World+Impact" alt="Typing Animation" />
-</p>
-
-<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&height=36&lines=Backend+Developer;Data+Analytics+Enthusiast;IEEE+Member;Open+Source+Learner;Building+Technology+for+Real-World+Impact" alt="Typing Animation" />
+  </a><br>
   <img src="working.gif" width="200" alt="Working Animation" />
-</p>
+</div>
 
 <h3 align="center">
 CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEEE Member
