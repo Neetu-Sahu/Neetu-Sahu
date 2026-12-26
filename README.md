@@ -6,6 +6,10 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=760&lines=Backend+Developer;Data+Analytics+Enthusiast;IEEE+Member;Open+Source+Learner;Building+Technology+for+Real-World+Impact" alt="Typing Animation" />
 </p>
 
+<p align="center">
+  <img src="working.gif" width="200" alt="Working Animation" />
+</p>
+
 <h3 align="center">
 CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEEE Member
 </h3>
