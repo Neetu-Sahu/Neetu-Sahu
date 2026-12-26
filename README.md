@@ -28,36 +28,6 @@ CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEE
 
 ---
 
-# 🚀 About Me
-
-<p align="center">
-<a href="https://portfolio-alpha-ochre-ejeqekgnuj.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white"/>
-</a>
-
-<a href="https://mail.google.com/mail/u/0/?fs=1&tf=cm&source=mailto&to=neetusahu183@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/neetu-sahu-83877522b/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Neetu-Sahu">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
-- 🎓 CSE'28 Student at SRMS CET, Bareilly
-- 💻 Focused on Backend Development using Python, FastAPI, Flask, Django, and Node.js
-- 🗄️ Passionate about databases, API architecture, and scalable application design
-- 📊 Exploring Data Analytics, Machine Learning, and intelligent data-driven solutions
-- 🌱 Currently learning System Design, Cloud Technologies, and distributed systems
-- 🤝 Active IEEE Member who enjoys collaborating and contributing to tech communities
-- ⚡ Building impactful products that solve real-world problems
-
----
-
 # 🛠 Tech Stack
 
 | Category | Technologies |
@@ -96,7 +66,7 @@ CSE'28 Student • Backend & API Developer • Data Analytics Enthusiast • IEE
 > ## 📄 A Comparative Artificial Intelligence Framework for Network Intrusion Detection Using Flow-Based Features
 >
 > **Journal:** Cureus Journal of Computer Science (Springer Nature) • **Type:** Original Article • **Published:** December 17, 2026  
-> **Co-authors:** Rudra Pratap Singh, Dev Saxena, Neetu Sahu, Rachit Kanchan, Dr. Pradeep Kumar Sharma  
+> **Co-authors:** Rudra Pratap Singh, Dev Saxena, Rachit Kanchan, Dr. Pradeep Kumar Sharma  
 > [🔗 Read Paper (DOI: 10.7759/s44389-026-00438-8)](https://doi.org/10.7759/s44389-026-00438-8)
 
 ---
